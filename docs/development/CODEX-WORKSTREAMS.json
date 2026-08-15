@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Thomash100/Global/main/docs/development/CODEX-PROJECTS.schema.json",
+  "schemaVersion": 1,
+  "registryVersion": "1.0.0",
+  "generatedAt": "2026-08-15T14:00:00+02:00",
+  "identityStandard": "global.development.identity@1.0.0",
+  "sourcePolicy": {
+    "scope": "project-local",
+    "localRepository": "Thomash100/Testversionen",
+    "globalRegistry": "https://github.com/Thomash100/Global/blob/main/docs/development/CODEX-PROJECTS.json",
+    "localStateWins": true,
+    "historyRewriteAllowed": false
+  },
+  "statusValues": [
+    "PLANNED",
+    "ACTIVE",
+    "TECHNICALLY_COMPLETE",
+    "MANUAL_REVIEW_REQUIRED",
+    "BLOCKED",
+    "READY_FOR_NEXT",
+    "INTEGRATED",
+    "RELEASED",
+    "SUPERSEDED"
+  ],
+  "projects": [
+    {
+      "projectCode": "TV",
+      "projectName": "Testversionen",
+      "repositories": [
+        {
+          "repository": "Thomash100/Testversionen",
+          "role": "test-release-index",
+          "defaultBranch": "main",
+          "status": "ACTIVE",
+          "note": "Artefakt- und Downloadindex, kein primärer Produktcode."
+        }
+      ],
+      "workstreams": [
+        {
+          "workstreamId": "TV-RELEASES",
+          "workstreamName": "Testrelease- und Downloadindex",
+          "chatTitle": "TV-RELEASES – Testversionen – Downloadindex",
+          "repository": "Thomash100/Testversionen",
+          "identityState": "LEGACY_UNPHASED",
+          "phasePolicy": "legacy-gaps",
+          "currentPhase": null,
+          "lastCompletedPhase": null,
+          "nextPlannedPhase": null,
+          "status": "ACTIVE",
+          "branch": "main",
+          "pullRequest": null,
+          "manualGate": null,
+          "phases": [],
+          "historicalIds": [
+            "v1.6.10"
+          ],
+          "legacyReferences": [],
+          "blockedReason": "Produktbezogene Releases behalten die Development-ID des Quellprojekts; dieser Index startet keine eigene Produktphase."
+        }
+      ]
+    }
+  ]
+}
